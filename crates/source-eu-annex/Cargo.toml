@@ -1,0 +1,22 @@
+[package]
+name = "sanctions-source-eu-annex"
+description = "EU Regulation 833/2014 Annex IV source for Sanctions: entities supporting Russia's military and industrial complex, read from the consolidated text on EUR-Lex"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+sanctions-core.workspace = true
+sanctions-source.workspace = true
+
+[dev-dependencies]
+sanctions-source = { workspace = true, features = ["testing"] }
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "implementation"
+implements = "sanctions-source"

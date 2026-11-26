@@ -1,0 +1,30 @@
+[package]
+name = "sanctions-index-remote"
+description = "Sanctions index over the hosted k-anonymity range API"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+sanctions-core.workspace = true
+sanctions-index.workspace = true
+sanctions-snapshot.workspace = true
+async-trait.workspace = true
+futures.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+sanctions-index = { workspace = true, features = ["testing"] }
+sanctions-server.workspace = true
+axum.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "implementation"
+implements = "sanctions-index"

@@ -1,0 +1,19 @@
+[package]
+name = "sanctions-link"
+description = "Links list entries to LEIs and websites from GLEIF and Wikidata for Sanctions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+sanctions-core.workspace = true
+sanctions-names.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "library"

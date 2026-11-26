@@ -1,0 +1,48 @@
+[package]
+name = "sanctions"
+description = "Sanctions and trade-risk screening for mail: update lists, check messages, serve the API"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+sanctions-core.workspace = true
+sanctions-engine.workspace = true
+sanctions-extract.workspace = true
+sanctions-index.workspace = true
+sanctions-index-memory.workspace = true
+sanctions-index-remote.workspace = true
+sanctions-server.workspace = true
+sanctions-snapshot.workspace = true
+sanctions-source.workspace = true
+sanctions-source-ofac.workspace = true
+sanctions-source-uk.workspace = true
+sanctions-source-eu.workspace = true
+sanctions-source-eu-annex.workspace = true
+sanctions-source-wb.workspace = true
+sanctions-source-ca.workspace = true
+sanctions-source-un.workspace = true
+sanctions-source-csl.workspace = true
+sanctions-source-uk-ch.workspace = true
+sanctions-source-bodacc.workspace = true
+sanctions-catalog.workspace = true
+sanctions-link.workspace = true
+zip.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+clap.workspace = true
+getrandom.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "app"

@@ -1,0 +1,30 @@
+[package]
+name = "sanctions-engine"
+description = "Sanctions engine: extract, look up, apply policy, build the verdict"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+sanctions-core.workspace = true
+sanctions-extract.workspace = true
+sanctions-index.workspace = true
+sanctions-names.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+sanctions-index = { workspace = true, features = ["testing"] }
+sanctions-index-memory.workspace = true
+async-trait.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "library"

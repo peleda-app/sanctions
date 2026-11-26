@@ -1,0 +1,27 @@
+[tools]
+rust = "1.99"
+
+[tasks.check]
+description = "Everything CI runs on every push"
+run = [
+  "bash scripts/check-unsafe.sh",
+  "cargo fmt --all --check",
+  "cargo fmt --check --manifest-path fuzz/Cargo.toml",
+  "cargo check --manifest-path fuzz/Cargo.toml --bins",
+  "cargo clippy --workspace --all-targets -- -D warnings",
+  "cargo test --workspace",
+  "mise run dojo",
+]
+
+[tasks.fuzz]
+description = "Fuzz: `mise run fuzz -- all 60` (every target 60 s), `mise run fuzz -- <target> [secs]`, `build`, `list`, `replay <target> <file>`"
+run = "bash fuzz/run.sh"
+
+
+[tasks.network]
+description = "Tests against live list publications"
+run = "cargo test --workspace -- --ignored"
+
+[tasks.dojo]
+description = "dojo check: an installed dojo, else the dojo checkout beside this repository, else skipped (CI until peleda-app/dojo is published)"
+run = 'if command -v dojo >/dev/null; then dojo check "$PWD"; elif [ -d ../dojo ]; then mise exec -C ../dojo -- cargo run -q -p dojo -- check "$PWD"; else echo "dojo: skipped, no dojo binary and no ../dojo checkout"; fi'

@@ -1,0 +1,24 @@
+[package]
+name = "sanctions-source"
+description = "Source contract for Sanctions: stream one publication of a list into entries"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[features]
+testing = []
+
+[dependencies]
+sanctions-core.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+sanctions-source = { path = ".", features = ["testing"] }
+
+[package.metadata.dojo]
+kind = "contract"

@@ -1,0 +1,64 @@
+[workspace]
+resolver = "3"
+members = ["apps/*", "crates/*"]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.99"
+repository = "https://github.com/peleda-app/sanctions"
+
+[workspace.dependencies]
+sanctions-core = { path = "crates/core", version = "0.0.0" }
+sanctions-source = { path = "crates/source", version = "0.0.0" }
+sanctions-names = { path = "crates/names", version = "0.0.0" }
+sanctions-snapshot = { path = "crates/snapshot", version = "0.0.0" }
+sanctions-index = { path = "crates/index", version = "0.0.0" }
+sanctions-index-memory = { path = "crates/index-memory", version = "0.0.0" }
+sanctions-index-remote = { path = "crates/index-remote", version = "0.0.0" }
+sanctions-extract = { path = "crates/extract", version = "0.0.0" }
+sanctions-engine = { path = "crates/engine", version = "0.0.0" }
+sanctions-server = { path = "crates/server", version = "0.0.0" }
+sanctions-link = { path = "crates/link", version = "0.0.0" }
+sanctions-catalog = { path = "crates/catalog", version = "0.0.0" }
+sanctions-source-ofac = { path = "crates/source-ofac", version = "0.0.0" }
+sanctions-source-uk = { path = "crates/source-uk", version = "0.0.0" }
+sanctions-source-eu = { path = "crates/source-eu", version = "0.0.0" }
+sanctions-source-ca = { path = "crates/source-ca", version = "0.0.0" }
+sanctions-source-un = { path = "crates/source-un", version = "0.0.0" }
+sanctions-source-csl = { path = "crates/source-csl", version = "0.0.0" }
+sanctions-source-uk-ch = { path = "crates/source-uk-ch", version = "0.0.0" }
+sanctions-source-bodacc = { path = "crates/source-bodacc", version = "0.0.0" }
+sanctions-source-eu-annex = { path = "crates/source-eu-annex", version = "0.0.0" }
+sanctions-source-wb = { path = "crates/source-wb", version = "0.0.0" }
+
+anyhow = "1"
+async-trait = "0.1"
+axum = "0.8"
+clap = { version = "4", features = ["derive"] }
+deunicode = "1"
+ed25519-dalek = "3"
+futures = "0.3"
+getrandom = "0.4"
+idna = "1"
+mail-parser = "1"
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "gzip"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "fs", "io-util", "net", "signal"] }
+tower = { version = "0.5", features = ["util"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+quick-xml = "0.42"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+sha2 = "0.11"
+thiserror = "2"
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+csv = "1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }

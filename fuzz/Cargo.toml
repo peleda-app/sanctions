@@ -1,0 +1,151 @@
+[package]
+name = "sanctions-fuzz"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[package.metadata.dojo]
+kind = "fuzz"
+
+[workspace]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dependencies]
+libfuzzer-sys = "0.4"
+axum = "0.8"
+tokio = { version = "1", features = ["rt"] }
+tower = { version = "0.5", features = ["util"] }
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+serde_json = "1"
+sanctions-core = { path = "../crates/core" }
+sanctions-source = { path = "../crates/source" }
+sanctions-names = { path = "../crates/names" }
+sanctions-snapshot = { path = "../crates/snapshot" }
+sanctions-index = { path = "../crates/index", features = ["testing"] }
+sanctions-index-memory = { path = "../crates/index-memory" }
+sanctions-extract = { path = "../crates/extract" }
+sanctions-engine = { path = "../crates/engine" }
+sanctions-server = { path = "../crates/server" }
+sanctions-link = { path = "../crates/link" }
+sanctions-catalog = { path = "../crates/catalog" }
+sanctions-source-ofac = { path = "../crates/source-ofac" }
+sanctions-source-uk = { path = "../crates/source-uk" }
+sanctions-source-eu = { path = "../crates/source-eu" }
+sanctions-source-ca = { path = "../crates/source-ca" }
+sanctions-source-un = { path = "../crates/source-un" }
+sanctions-source-csl = { path = "../crates/source-csl" }
+sanctions-source-uk-ch = { path = "../crates/source-uk-ch" }
+sanctions-source-bodacc = { path = "../crates/source-bodacc" }
+sanctions-source-eu-annex = { path = "../crates/source-eu-annex" }
+sanctions-source-wb = { path = "../crates/source-wb" }
+
+[[bin]]
+name = "source_ofac"
+path = "fuzz_targets/source_ofac.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_eu"
+path = "fuzz_targets/source_eu.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_uk"
+path = "fuzz_targets/source_uk.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_ca"
+path = "fuzz_targets/source_ca.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_un"
+path = "fuzz_targets/source_un.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_csl"
+path = "fuzz_targets/source_csl.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_wb"
+path = "fuzz_targets/source_wb.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_bodacc"
+path = "fuzz_targets/source_bodacc.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_uk_ch"
+path = "fuzz_targets/source_uk_ch.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "source_eu_annex"
+path = "fuzz_targets/source_eu_annex.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "snapshot_open"
+path = "fuzz_targets/snapshot_open.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "link_parse"
+path = "fuzz_targets/link_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "extract_message"
+path = "fuzz_targets/extract_message.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "identifiers"
+path = "fuzz_targets/identifiers.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "server_request"
+path = "fuzz_targets/server_request.rs"
+test = false
+doc = false
+bench = false

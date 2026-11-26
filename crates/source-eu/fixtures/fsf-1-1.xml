@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Invented entries in the shape of the EU Financial Sanctions Files XML 1.1. No real party appears here. -->
+<export xmlns="http://eu.europa.ec/fpi/fsd/export" generationDate="2026-03-07T16:51:00.798+01:00" globalFileId="900001">
+    <sanctionEntity designationDate="2022-03-15" designationDetails="" unitedNationId="" euReferenceNumber="EU.9001.12" logicalId="90001">
+        <remark>Invented trading company &amp; partners.</remark>
+        <regulation regulationType="regulation" organisationType="council" publicationDate="2026-01-10" entryIntoForceDate="2026-01-10" numberTitle="2026/1 (OJ L1)" programme="UKR" logicalId="5001">
+            <publicationUrl>https://eur-lex.example.org/legal-content/EN/TXT/PDF/?uri=CELEX:0&amp;rid=1</publicationUrl>
+        </regulation>
+        <regulation regulationType="amendment" organisationType="council" publicationDate="2026-02-10" entryIntoForceDate="2026-02-10" numberTitle="2026/2 (OJ L2)" programme="RUS" logicalId="5002">
+            <publicationUrl>https://eur-lex.example.org/legal-content/EN/TXT/PDF/?uri=CELEX:1</publicationUrl>
+        </regulation>
+        <subjectType code="enterprise" classificationCode="E"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="Example Trading Company &amp; Partners" function="" title="" nameLanguage="EN" strong="true" regulationLanguage="en" logicalId="7001">
+            <regulationSummary regulationType="regulation" publicationDate="2026-01-10" numberTitle="2026/1 (OJ L1)" publicationUrl="https://eur-lex.example.org/legal-content/EN/TXT/PDF/?uri=CELEX:0&amp;rid=1"/>
+        </nameAlias>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="Пример Трейдинг" function="" title="" nameLanguage="RU" strong="true" regulationLanguage="en" logicalId="7002">
+            <regulationSummary regulationType="regulation" publicationDate="2026-01-10" numberTitle="2026/1 (OJ L1)" publicationUrl="https://eur-lex.example.org/legal-content/EN/TXT/PDF/?uri=CELEX:0&amp;rid=1"/>
+        </nameAlias>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="  Example   Trading Co  " function="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7003"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="EXCO" function="" title="" nameLanguage="" strong="false" regulationLanguage="en" logicalId="7004"/>
+        <address city="Example City" street="1 Example Street" poBox="" zipCode="00001" region="" place="" asAtListingTime="false" countryIso2Code="XA" countryDescription="EXAMPLELAND" regulationLanguage="en" logicalId="8001">
+            <contactInfo key="PHONE" value="+000 0000 0000"/>
+            <contactInfo key="EMAIL" value="sales@example.org; info@ example-trading.example and contact@localhost"/>
+            <contactInfo key="WEB" value="Website: https://www.example-trading.example/about , www.example .org"/>
+            <regulationSummary regulationType="amendment" publicationDate="2026-02-10" numberTitle="2026/2 (OJ L2)" publicationUrl="https://eur-lex.example.org/legal-content/EN/TXT/PDF/?uri=CELEX:1"/>
+        </address>
+        <address city="" street="" poBox="" zipCode="" region="" place="" asAtListingTime="false" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="8002"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="EXAM PL2A" region="" identificationTypeCode="swiftbic" identificationTypeDescription="SWIFT BIC" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9001"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="1234568" region="" identificationTypeCode="imo" identificationTypeDescription="IMO (vessel identification)" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9002">
+            <remark>Company number</remark>
+        </identification>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="0000000000" region="" identificationTypeCode="regnumber" identificationTypeDescription="Registration Number" countryIso2Code="XA" countryDescription="EXAMPLELAND" regulationLanguage="en" logicalId="9003"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="7700000009" region="" identificationTypeCode="fiscalcode" identificationTypeDescription="Fiscal Code" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="9004"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="1020000000008" region="" identificationTypeCode="regnumber" identificationTypeDescription="Registration Number" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="9005"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="302000000000002" region="" identificationTypeCode="other" identificationTypeDescription="Other identification number" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="9006"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="57000001" region="" identificationTypeCode="other" identificationTypeDescription="Other identification number" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="9007"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="770000000082" region="" identificationTypeCode="fiscalcode" identificationTypeDescription="Fiscal Code" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9008"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="13/EX (N)-1" region="" identificationTypeCode="regnumber" identificationTypeDescription="Registration Number" countryIso2Code="XA" countryDescription="EXAMPLELAND" regulationLanguage="en" logicalId="9009"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="true" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="7700000009" region="" identificationTypeCode="taxid" identificationTypeDescription="Tax Identification Number" countryIso2Code="XB" countryDescription="OTHERLAND" regulationLanguage="en" logicalId="9010"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="XB 123.456" region="" identificationTypeCode="taxid" identificationTypeDescription="Tax Identification Number" countryIso2Code="XB" countryDescription="OTHERLAND" regulationLanguage="en" logicalId="9011"/>
+    </sanctionEntity>
+    <sanctionEntity designationDate="2026-13-01" designationDetails="Invented &quot;designation&quot; details" unitedNationId="" euReferenceNumber="EU.9002.34" logicalId="90002">
+        <remark>Jane Example is an invented person.</remark>
+        <regulation regulationType="regulation" organisationType="council" publicationDate="2026-01-10" entryIntoForceDate="2026-01-10" numberTitle="2026/1 (OJ L1)" programme="UKR" logicalId="5001">
+            <publicationUrl>https://eur-lex.example.org/legal-content/EN/TXT/PDF/?uri=CELEX:0</publicationUrl>
+        </regulation>
+        <subjectType code="person" classificationCode="P"/>
+        <nameAlias firstName="Jane" middleName="Q." lastName="Example" wholeName="" function="Director" gender="F" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7101"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="Jane &quot;JQ&quot; Example" function="" gender="F" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7102"/>
+        <citizenship region="" countryIso2Code="XB" countryDescription="OTHERLAND" regulationLanguage="en" logicalId="6101"/>
+        <citizenship region="" countryIso2Code="xb" countryDescription="OTHERLAND" regulationLanguage="en" logicalId="6102"/>
+        <birthdate circa="false" calendarType="GREGORIAN" city="Example City" zipCode="" birthdate="1970-01-01" dayOfMonth="1" monthOfYear="1" year="1970" region="" place="" countryIso2Code="XC" countryDescription="THIRDLAND" regulationLanguage="en" logicalId="6103"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="X0000000" region="" identificationTypeCode="passport" identificationTypeDescription="National passport" countryIso2Code="XB" countryDescription="OTHERLAND" regulationLanguage="en" logicalId="9101"/>
+    </sanctionEntity>
+    <sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="EU.9003.56" logicalId="90003">
+        <regulation regulationType="regulation" organisationType="council" publicationDate="2026-01-10" entryIntoForceDate="2026-01-10" numberTitle="2026/1 (OJ L1)" programme="" logicalId="5003"/>
+        <subjectType code="enterprise" classificationCode="E"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="Example Star" function="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7201"></nameAlias>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="" region="" identificationTypeCode="imo" identificationTypeDescription="IMO (vessel identification)" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9201">
+            <remark></remark>
+        </identification>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="IMO 9876543" nameOnDocument="" number="" region="" identificationTypeCode="imo" identificationTypeDescription="IMO (vessel identification)" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9202"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="true" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="1234567" region="" identificationTypeCode="imo" identificationTypeDescription="IMO (vessel identification)" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9203"/>
+    </sanctionEntity>
+    <sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="" logicalId="90004">
+        <subjectType code="person" classificationCode="P"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="John Example" function="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7301"/>
+    </sanctionEntity>
+    <sanctionEntity designationDate="2025-06-30" designationDetails="" unitedNationId="" euReferenceNumber="EU.9006.90" logicalId="90006">
+        <subjectType code="enterprise" classificationCode="E"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="Example Northern Works" function="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7501"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="1020000000008" region="" identificationTypeCode="regnumber" identificationTypeDescription="Registration Number" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9501"/>
+        <identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" latinNumber="" nameOnDocument="" number="12345" region="" identificationTypeCode="taxid" identificationTypeDescription="Tax Identification Number" countryIso2Code="00" countryDescription="UNKNOWN" regulationLanguage="en" logicalId="9502"/>
+        <address city="Example City" street="" poBox="" zipCode="" region="" place="" asAtListingTime="false" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="8501"/>
+    </sanctionEntity>
+    <sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="EU.9005.78" logicalId="90005">
+        <subjectType code="enterprise" classificationCode="E"/>
+        <nameAlias firstName="" middleName="" lastName="" wholeName="   " function="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="7401"/>
+    </sanctionEntity>
+</export>

@@ -1,0 +1,10 @@
+[repo]
+name = "sanctions"
+
+[checks]
+fuzz = true
+
+# [[allow]]
+# check = "MOD-ANYHOW"
+# path = "crates/example"
+# reason = "why the rule cannot hold here"

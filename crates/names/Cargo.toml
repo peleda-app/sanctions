@@ -1,0 +1,19 @@
+[package]
+name = "sanctions-names"
+description = "Name normalization, exact name keys and similarity for Sanctions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+deunicode.workspace = true
+sha2.workspace = true
+sanctions-core.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "library"

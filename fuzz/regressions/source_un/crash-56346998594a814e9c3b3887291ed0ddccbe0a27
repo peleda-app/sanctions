@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Invented entries in the shape of the UN Security Council Consolidated List XML. No real party appears here. -->
+<CONSOLIDATED_LIST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://scsanctions.un.org/sc-sanctions.xsd" dateGenerated="2026-03-07T00:00:00.942Z">
+  <INDIVIDUALS>
+    <INDIVIDUAL>
+      <DATAID>9900001</DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME>JANE</FIRST_NAME>
+      <SECOND_NAME>QUINCY</SECOND_NAME>
+      <THIRD_NAME>EXAMPLE</THIRD_NAME>
+      <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>QDi.901</REFERENCE_NUMBER>
+      <LISTED_ON>2026-01-10</LISTED_ON>
+      <NAME_ORIGINAL_SCRIPT>Джейн Пример</NAME_ORIGINAL_SCRIPT>
+      <COMMENTS1>Invented person. Father&apos;s name is John Example. Review pursuant to resolution 0000 (2026) was concluded on 1 Jan. 2026.</COMMENTS1>
+      <TITLE>
+        <VALUE>Doctor</VALUE>
+      </TITLE>
+      <NATIONALITY>
+        <VALUE>Exampleland</VALUE>
+      </NATIONALITY>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE>2026-02-10</VALUE>
+      </LAST_DAY_UPDATED>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Jane Exampel</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>a.k.a.</QUALITY>
+        <ALIAS_NAME>J. Q. Example; Jane Q.   Example</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Umm Example</ALIAS_NAME>
+        <NOTE>nickname</NOTE>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY/>
+        <ALIAS_NAME/>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ADDRESS>
+        <CITY>Example City</CITY>
+        <COUNTRY>Exampleland</COUNTRY>
+        <NOTE>as of early 2026</NOTE>
+      </INDIVIDUAL_ADDRESS>
+      <INDIVIDUAL_DATE_OF_BIRTH>
+        <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
+        <YEAR>1970</YEAR>
+      </INDIVIDUAL_DATE_OF_BIRTH>
+      <INDIVIDUAL_PLACE_OF_BIRTH>
+        <COUNTRY/>
+      </INDIVIDUAL_PLACE_OF_BIRTH>
+      <INDIVIDUAL_DOCUMENT>
+        <TYPE_OF_DOCUMENT>Passport</TYPE_OF_DOCUMENT>
+        <NUMBER>X0000000</NUMBER>
+        <ISSUING_COUNTRY>Exampleland</ISSUING_COUNTRY>
+      </INDIVIDUAL_DOCUMENT>
+      <SORT_KEY/>
+      <SORT_KEY_LAST_MOD/>
+    </INDIVIDUAL>
+    <INDIVIDUAL>
+      <DATAID>9900002</DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME/>
+      <UN_LIST_TYPE>Taliban</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>TAi.902</REFERENCE_NUMBER>
+      <LISTED_ON>2026-01-10</LISTED_ON>
+      <COMMENTS1/>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY/>
+        <ALIAS_NAME/>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_DOCUMENT/>
+    </INDIVIDUAL>
+  </INDIVIDUALS>
+  <ENTITIES>
+    <ENTITY>
+      <DATAID>9900003</DATAID>
+      <VERSIONNUM>2</VERSIONNUM>
+      <FIRST_NAME>EXAMPLE TRADING COMPANY &amp; PARTNERS</FIRST_NAME>
+      <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>KPe.901</REFERENCE_NUMBER>
+      <LISTED_ON>2015-07-01-04:00</LISTED_ON>
+      <COMMENTS1>Invented company. Email: sales@example.org; info@example-trading.exa}ple. SWIFT/BIC: EXAMPL2A. SWIFT code not known. Operates the vessel EXAMPLE STAR (IMO) Number: 9876541. Company IMO number: 1234568. Former contact info@localhost.</COMMENTS1>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE>2026-02-10</VALUE>
+      </LAST_DAY_UPDATED>
+      <ENTITY_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>EXAMPLE TRADING CO</ALIAS_NAME>
+      </ENTITY_ALIAS>
+      <ENTITY_ALIAS>
+        <QUALITY>f.k.a.</QUALITY>
+        <ALIAS_NAME>EXAMPLE IMPORT CORPORATION</ALIAS_NAME>
+      </ENTITY_ALIAS>
+      <ENTITY_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>EXCO</ALIAS_NAME>
+      </ENTITY_ALIAS>
+      <ENTITY_ADDRESS>
+        <STREET>1 Example Street</STREET>
+        <CITY>Example City</CITY>
+        <COUNTRY>Exampleland</COUNTRY>
+        <NOTE>Email: contact@example.com</NOTE>
+      </ENTITY_ADDRESS>
+      <SORT_KEY/>
+      <SORT_KEY_LAST_MOD/>
+    </ENTITY>
+    <ENTITY>
+      <DATAID>9900004</DATAID>
+ /DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME>JANE</FIRST_NAME>
+      <SECOND_NAME>QUINCY</SECOND_NAME>
+      <THIRD_NAME>EXAMPLE</THIRD_NAME>
+      <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>QDi.901</REFERENCE_NUMBER>
+      <LISTEDTY_ADDRESS/>
+    </ENTITY>
+  </ENTITIES>
+</CONSOLIDATED_LIST>

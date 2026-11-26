@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Invented records in the shape of the Consolidated Canadian Autonomous Sanctions List. No real party appears here. -->
+<data-set xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<record>
+		<Country-Pays>Exampleland / Exemplonie</Country-Pays>
+		<LastName-NomDeFamille>EXAMPLE</LastName-NomDeFamille>
+		<GivenName-Prenom>Jane Quinn</GivenName-Prenom>
+		<Aliases-Alias>Jane Q. Example, Janet;  Russian: Джейн Пример</Aliases-Alias>
+		<DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire>1970-01-01</DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire>
+		<Schedule-Annexe>1, Part 1</Schedule-Annexe>
+		<Item-NumeroDarticle>1</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2024-01-15</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Exampleland / Exemplonie</Country-Pays>
+		<EntityOrShip-EntiteOuNavire>Example Trading Company &amp; Partners</EntityOrShip-EntiteOuNavire>
+		<Aliases-Alias>Example Trading Co, LLC; ООО "Пример", ООО / Example Holdings</Aliases-Alias>
+		<Schedule-Annexe>1, Part 2</Schedule-Annexe>
+		<Item-NumeroDarticle>2</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2024-01-15</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Exampleland / Exemplonie</Country-Pays>
+		<EntityOrShip-EntiteOuNavire>EXAMPLE STAR</EntityOrShip-EntiteOuNavire>
+		<TitleOrShipType-TitreOuTypeDeNavire>Oil Tanker | Pétrolier</TitleOrShipType-TitreOuTypeDeNavire>
+		<ShipIMONumber-NumeroOMIDuNavire> 1234567 </ShipIMONumber-NumeroOMIDuNavire>
+		<DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire>2005</DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire>
+		<Schedule-Annexe>1.1</Schedule-Annexe>
+		<Item-NumeroDarticle>3</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2025-2-20</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Exampleland / Exemplonie</Country-Pays>
+		<EntityOrShip-EntiteOuNavire>EXAMPLE MOON</EntityOrShip-EntiteOuNavire>
+		<TitleOrShipType-TitreOuTypeDeNavire>General Cargo |
+Cargo classique</TitleOrShipType-TitreOuTypeDeNavire>
+		<ShipIMONumber-NumeroOMIDuNavire>1234568</ShipIMONumber-NumeroOMIDuNavire>
+		<Schedule-Annexe>1.1</Schedule-Annexe>
+		<Item-NumeroDarticle>4</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2025-02-20</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Justice for Example Officials Regulations (JEOR) / Règlement sur la justice pour les officiels exemplaires (RJOE)</Country-Pays>
+		<LastName-NomDeFamille>Example</LastName-NomDeFamille>
+		<GivenName-Prenom>John</GivenName-Prenom>
+		<TitleOrShipType-TitreOuTypeDeNavire>Colonel</TitleOrShipType-TitreOuTypeDeNavire>
+		<Item-NumeroDarticle>1</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2023-05-05</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Exampleland / Exemplonie</Country-Pays>
+		<LastName-NomDeFamille>Example-Other</LastName-NomDeFamille>
+		<GivenName-Prenom>Sam</GivenName-Prenom>
+		<Schedule-Annexe>1, Part 1 </Schedule-Annexe>
+		<Item-NumeroDarticle>1</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2024-01-15</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Otherland </Country-Pays>
+		<GivenName-Prenom>Nameless</GivenName-Prenom>
+		<Schedule-Annexe>Part 1</Schedule-Annexe>
+		<DateOfListing-DateDinscription>2024-01-15</DateOfListing-DateDinscription>
+	</record>
+	<record>
+		<Country-Pays>Otherland </Country-Pays>
+		<Schedule-Annexe>Part 1</Schedule-Annexe>
+		<Item-NumeroDarticle>9</Item-NumeroDarticle>
+		<DateOfListing-DateDinscription>2024-01-15</DateOfListing-DateDinscription>
+	</record>
+</data-set>

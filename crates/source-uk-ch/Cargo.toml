@@ -1,0 +1,24 @@
+[package]
+name = "sanctions-source-uk-ch"
+description = "UK Companies House insolvency source for Sanctions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+csv.workspace = true
+sanctions-core.workspace = true
+sanctions-source.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+sanctions-source = { workspace = true, features = ["testing"] }
+
+[lints]
+workspace = true
+
+[package.metadata.dojo]
+kind = "implementation"
+implements = "sanctions-source"

@@ -1,0 +1,30 @@
+Sanctions
+Copyright (c) 2026 Sanctions contributors
+
+The repository contains no list data. The binary downloads lists from their publishers, and the
+snapshots it builds carry the following attributions:
+
+- US Department of the Treasury, Office of Foreign Assets Control: Specially Designated Nationals
+  and consolidated sanctions lists. Works of the US government, in the public domain.
+- European Commission: consolidated list of persons, groups and entities subject to EU financial
+  sanctions. Reuse authorised under Commission Decision 2011/833/EU.
+- Council of the European Union, via EUR-Lex: Annex IV of Council Regulation (EU) No 833/2014,
+  from the consolidated text. © European Union, licensed under CC BY 4.0 (EUR-Lex consolidated
+  texts; Commission Decision 2011/833/EU); entries extracted and normalized.
+- UK Foreign, Commonwealth and Development Office: UK Sanctions List. Contains public sector
+  information licensed under the Open Government Licence v3.0.
+- Global Affairs Canada: Consolidated Canadian Autonomous Sanctions List. Contains information
+  licensed under the Open Government Licence – Canada.
+- United Nations Security Council: consolidated sanctions list.
+- US Department of Commerce, International Trade Administration: Consolidated Screening List
+  (Bureau of Industry and Security and State Department lists). Works of the US government, in
+  the public domain.
+- World Bank Group: listing of debarred and cross-debarred firms and individuals. Used, with
+  attribution, under the World Bank Group Terms and Conditions for non-commercial use; this
+  database is free and non-commercial.
+- UK Companies House: Free Company Data Product. Contains public sector information licensed under
+  the Open Government Licence v3.0.
+- DILA, Bulletin officiel des annonces civiles et commerciales (BODACC): collective proceedings
+  open data, Licence Ouverte 2.0 (Etalab).
+- GLEIF: BIC-to-LEI relationship files, CC0.
+- Wikidata: official websites and identifiers of organizations, CC0.

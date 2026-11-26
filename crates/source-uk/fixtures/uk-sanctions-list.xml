@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Invented designations in the shape of the UK Sanctions List XML. No real party appears here. -->
+<Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DateGenerated>07/03/2026</DateGenerated>
+  <Designation>
+    <LastUpdated>01/02/2026</LastUpdated>
+    <DateDesignated>15/01/2024</DateDesignated>
+    <UniqueID>XEX0001</UniqueID>
+    <OFSIGroupID>99001</OFSIGroupID>
+    <Names>
+      <Name>
+        <Name6>EXAMPLE TRADING COMPANY &amp; PARTNERS</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name6>Example Trading Co</Name6>
+        <NameType>Primary name variation</NameType>
+      </Name>
+      <Name>
+        <Name6>Example Holdings</Name6>
+        <NameType>Alias</NameType>
+        <AliasStrength>Good quality a.k.a</AliasStrength>
+      </Name>
+      <Name>
+        <Name6>EXCO</Name6>
+        <NameType>Alias</NameType>
+        <AliasStrength>Low quality a.k.a</AliasStrength>
+      </Name>
+    </Names>
+    <NonLatinNames>
+      <NonLatinName>
+        <NameNonLatinScript>ПРИМЕР ТРЕЙДИНГ</NameNonLatinScript>
+        <NonLatinScriptType>Cyrillic</NonLatinScriptType>
+        <NonLatinScriptLanguage>Russian</NonLatinScriptLanguage>
+      </NonLatinName>
+    </NonLatinNames>
+    <RegimeName>The Example (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Entity</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Trust services sanctions</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>true</AssetFreeze>
+      <TravelBan>false</TravelBan>
+    </SanctionsImposedIndicators>
+    <OtherInformation>Invented record.</OtherInformation>
+    <UKStatementofReasons>Invented statement.</UKStatementofReasons>
+    <Addresses>
+      <Address>
+        <AddressLine1>1 Example Street</AddressLine1>
+        <AddressCountry>Iceland</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>2 Example Road</AddressLine1>
+        <AddressCountry>Exampleland</AddressCountry>
+      </Address>
+    </Addresses>
+    <PhoneNumbers>
+      <PhoneNumber>+000 0000 0000</PhoneNumber>
+    </PhoneNumbers>
+    <EmailAddresses>
+      <EmailAddress>Info@Example.org&#160;</EmailAddress>
+      <EmailAddress>sales@example-trading.example and office@example-trading.example; info@broken example.com</EmailAddress>
+      <EmailAddress>www.example-web.example</EmailAddress>
+      <EmailAddress>www.broken example.org</EmailAddress>
+      <EmailAddress>Unknown </EmailAddress>
+    </EmailAddresses>
+    <Websites>
+      <Website>www.example-trading.example </Website>
+      <Website>Official web site: https://shop.example.org/en/</Website>
+      <Website>https://vk.com/example_trading|www.broken example.net</Website>
+    </Websites>
+    <EntityDetails>
+      <Entity>
+        <BusinessRegistrationNumbers>
+          <BusinessRegistrationNumber>0000000000</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1020000000008 Russia INN: 7700000009; KPP: 770001001</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>UK Company number - 123456 Legal Entity Identifier - example0000000000378</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 12345</BusinessRegistrationNumber>
+        </BusinessRegistrationNumbers>
+      </Entity>
+    </EntityDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>01/02/2026</LastUpdated>
+    <DateDesignated>02/12/2025</DateDesignated>
+    <UniqueID>XEX0002</UniqueID>
+    <Names>
+      <Name>
+        <Name1>Jane</Name1>
+        <Name2>Q.</Name2>
+        <Name6>EXAMPLE</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name1>Janet</Name1>
+        <Name6>EXAMPLE</Name6>
+        <NameType>ALias</NameType>
+      </Name>
+    </Names>
+    <Titles>
+      <Title>Dr</Title>
+    </Titles>
+    <RegimeName>The Example (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <DesignationSource>UK|UN</DesignationSource>
+    <SanctionsImposed>Asset freeze|Travel Ban</SanctionsImposed>
+    <IndividualDetails>
+      <Individual>
+        <DOBs>
+          <DOB>dd/mm/1970</DOB>
+        </DOBs>
+        <Nationalities>
+          <Nationality>Cyprus</Nationality>
+          <Nationality>Former USSR</Nationality>
+        </Nationalities>
+        <BirthDetails>
+          <Location>
+            <TownOfBirth>Example Town</TownOfBirth>
+            <CountryOfBirth>Malta</CountryOfBirth>
+          </Location>
+        </BirthDetails>
+        <Genders>
+          <Gender>Female</Gender>
+        </Genders>
+      </Individual>
+    </IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>01/02/2026</LastUpdated>
+    <DateDesignated>31/13/2024</DateDesignated>
+    <UniqueID>XEX0003</UniqueID>
+    <Names>
+      <Name>
+        <Name6>EXAMPLE STAR</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+    </Names>
+    <RegimeName>The Other Example (Sanctions) Regulations 2023</RegimeName>
+    <IndividualEntityShip>Ship</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Ship specification</SanctionsImposed>
+    <ShipDetails>
+      <Ship>
+        <IMONumbers>
+          <IMONumber>IMO1234567</IMONumber>
+          <IMONumber>IMO1234568</IMONumber>
+        </IMONumbers>
+        <CurrentBelievedFlagOfShips>
+          <CurrentBelievedFlagOfShip>Panama</CurrentBelievedFlagOfShip>
+        </CurrentBelievedFlagOfShips>
+        <TypeOfShipDetails>
+          <TypeOfShip>Crude Oil Tanker</TypeOfShip>
+        </TypeOfShipDetails>
+      </Ship>
+    </ShipDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>01/02/2026</LastUpdated>
+    <Names>
+      <Name>
+        <Name6>NO ID EXAMPLE</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+    </Names>
+    <RegimeName>The Example (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Entity</IndividualEntityShip>
+  </Designation>
+  <Designation>
+    <LastUpdated>01/02/2026</LastUpdated>
+    <UniqueID>XEX0005</UniqueID>
+    <Names>
+      <Name>
+        <NameType>Primary Name</NameType>
+      </Name>
+    </Names>
+    <RegimeName>The Example (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+  </Designation>
+</Designations>

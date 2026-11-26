@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- Invented entries in the shape of OFAC's advanced XML. No real party appears here. -->
+<Sanctions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="3" xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ADVANCED_XML">
+  <DateOfIssue CalendarTypeID="1">
+    <Year>2026</Year>
+    <Month>3</Month>
+    <Day>7</Day>
+  </DateOfIssue>
+  <ReferenceValueSets>
+    <AliasTypeValues>
+      <AliasType ID="1400">A.K.A.</AliasType>
+      <AliasType ID="1403">Name</AliasType>
+    </AliasTypeValues>
+    <CountryValues>
+      <Country ID="11001" ISO2="XA">Exampleland</Country>
+      <Country ID="11002" ISO2="XB">Otherland</Country>
+      <Country ID="11003" ISO2="RU">Russia</Country>
+      <Country ID="11004" ISO2="GB">United Kingdom</Country>
+      <Country ID="11005" ISO2="FR">France</Country>
+    </CountryValues>
+    <FeatureTypeValues>
+      <FeatureType ID="10" FeatureTypeGroupID="1">Nationality Country</FeatureType>
+      <FeatureType ID="13" FeatureTypeGroupID="1">SWIFT/BIC</FeatureType>
+      <FeatureType ID="14" FeatureTypeGroupID="1">Website</FeatureType>
+      <FeatureType ID="21" FeatureTypeGroupID="1">Email Address</FeatureType>
+      <FeatureType ID="25" FeatureTypeGroupID="1">Location</FeatureType>
+      <FeatureType ID="344" FeatureTypeGroupID="1">Digital Currency Address - XBT</FeatureType>
+      <FeatureType ID="345" FeatureTypeGroupID="1">Digital Currency Address - ETH</FeatureType>
+    </FeatureTypeValues>
+    <IDRegDocTypeValues>
+      <IDRegDocType ID="1571">Passport</IDRegDocType>
+      <IDRegDocType ID="1596">Tax ID No.</IDRegDocType>
+      <IDRegDocType ID="1603">UK Company Number</IDRegDocType>
+      <IDRegDocType ID="1626">Vessel Registration Identification</IDRegDocType>
+      <IDRegDocType ID="1636">Government Gazette Number</IDRegDocType>
+      <IDRegDocType ID="91752">Legal Entity Number</IDRegDocType>
+      <IDRegDocType ID="91761">Registration Number</IDRegDocType>
+    </IDRegDocTypeValues>
+    <NamePartTypeValues>
+      <NamePartType ID="1520">Last Name</NamePartType>
+      <NamePartType ID="1521">First Name</NamePartType>
+      <NamePartType ID="1522">Middle Name</NamePartType>
+      <NamePartType ID="1525">Entity Name</NamePartType>
+      <NamePartType ID="1526">Vessel Name</NamePartType>
+    </NamePartTypeValues>
+    <PartySubTypeValues>
+      <PartySubType ID="1" PartyTypeID="4">Vessel</PartySubType>
+      <PartySubType ID="2" PartyTypeID="4">Aircraft</PartySubType>
+      <PartySubType ID="3" PartyTypeID="2">Unknown</PartySubType>
+      <PartySubType ID="4" PartyTypeID="1">Unknown</PartySubType>
+    </PartySubTypeValues>
+    <PartyTypeValues>
+      <PartyType ID="1">Individual</PartyType>
+      <PartyType ID="2">Entity</PartyType>
+      <PartyType ID="4">Transport</PartyType>
+    </PartyTypeValues>
+    <ReliabilityValues>
+      <Reliability ID="1560">Confirmed</Reliability>
+      <Reliability ID="1561">False</Reliability>
+      <Reliability ID="1">Unknown</Reliability>
+    </ReliabilityValues>
+    <ValidityValues>
+      <Validity ID="1">Valid</Validity>
+      <Validity ID="2">Fraudulent</Validity>
+    </ValidityValues>
+  </ReferenceValueSets>
+  <Locations>
+    <Location ID="501">
+      <LocationAreaCode AreaCodeID="11001" />
+      <LocationCountry CountryID="11001" CountryRelevanceID="1413" />
+      <FeatureVersionReference FeatureVersionID="9001" />
+    </Location>
+    <Location ID="502">
+      <LocationCountry CountryID="11002" CountryRelevanceID="1413" />
+    </Location>
+    <Location ID="503">
+      <LocationCountry CountryID="11003" CountryRelevanceID="1413" />
+    </Location>
+  </Locations>
+  <IDRegDocuments>
+    <IDRegDocument ID="1" IDRegDocTypeID="1626" IdentityID="7003" IssuedBy-CountryID="11001" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>IMO 1234567</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="2" IDRegDocTypeID="1626" IdentityID="7003" ValidityID="2">
+      <Comment />
+      <IDRegistrationNo>IMO 9876543</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="3" IDRegDocTypeID="1571" IdentityID="7002" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>X0000001</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="4" IDRegDocTypeID="91752" IdentityID="7001" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>example0000000000184</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="5" IDRegDocTypeID="91752" IdentityID="7001" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>EXAMPLE0000000000185</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="6" IDRegDocTypeID="91761" IdentityID="7001" IssuedBy-CountryID="11003" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>1020000000008</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="7" IDRegDocTypeID="1596" IdentityID="7001" IssuedBy-CountryID="11003" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>7700000009</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="8" IDRegDocTypeID="1636" IdentityID="7001" IssuedBy-CountryID="11003" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>00000001</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="9" IDRegDocTypeID="1603" IdentityID="7001" IssuedBy-CountryID="11004" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>123456</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="10" IDRegDocTypeID="91761" IdentityID="7001" IssuedBy-CountryID="11005" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>000 000 001 00011</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="11" IDRegDocTypeID="91761" IdentityID="7001" IssuedBy-CountryID="11001" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>HRB 1234 (Example Court)</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="12" IDRegDocTypeID="1596" IdentityID="7001" IssuedBy-CountryID="11002" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>XB 0001-02</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="13" IDRegDocTypeID="1596" IdentityID="7001" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>770000000082</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="14" IDRegDocTypeID="91761" IdentityID="7001" IssuedBy-CountryID="11001" ValidityID="2">
+      <Comment />
+      <IDRegistrationNo>99999</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="15" IDRegDocTypeID="1596" IdentityID="7005" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>770000000082 (Russia)</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+    <IDRegDocument ID="16" IDRegDocTypeID="91761" IdentityID="7005" ValidityID="1">
+      <Comment />
+      <IDRegistrationNo>12345</IDRegistrationNo>
+      <IssuingAuthority />
+    </IDRegDocument>
+  </IDRegDocuments>
+  <DistinctParties>
+    <DistinctParty FixedRef="90001">
+      <Comment>Telephone: invented</Comment>
+      <Profile ID="90001" PartySubTypeID="3">
+        <Identity ID="7001" FixedRef="90001" Primary="true" False="false">
+          <Alias FixedRef="90001" AliasTypeID="1400" Primary="false" LowQuality="false">
+            <DocumentedName ID="1" FixedRef="90001" DocNameStatusID="2">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="81" ScriptID="215" ScriptStatusID="1" Acronym="false">EXAMPLE TRADING CO</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <Alias FixedRef="90001" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="2" FixedRef="90001" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="80" ScriptID="215" ScriptStatusID="1" Acronym="false">EXAMPLE TRADING COMPANY &amp; PARTNERS</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <Alias FixedRef="90001" AliasTypeID="1400" Primary="false" LowQuality="true">
+            <DocumentedName ID="3" FixedRef="90001" DocNameStatusID="2">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="82" ScriptID="215" ScriptStatusID="1" Acronym="false">EXCO</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <Alias FixedRef="90001" AliasTypeID="1400" Primary="false" LowQuality="false">
+            <DocumentedName ID="4" FixedRef="90001" DocNameStatusID="2">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="83" ScriptID="220" ScriptStatusID="1" Acronym="false">ПРИМЕР ТРЕЙДИНГ</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <NamePartGroups>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="80" NamePartTypeID="1525" />
+            </MasterNamePartGroup>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="81" NamePartTypeID="1525" />
+            </MasterNamePartGroup>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="82" NamePartTypeID="1525" />
+            </MasterNamePartGroup>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="83" NamePartTypeID="1525" />
+            </MasterNamePartGroup>
+          </NamePartGroups>
+        </Identity>
+        <Feature ID="1" FeatureTypeID="14">
+          <FeatureVersion ID="9101" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">www.example-trading.example</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="2" FeatureTypeID="14">
+          <FeatureVersion ID="9102" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">http://shop.example.org/branch/index.php?p=l&amp;f=i</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="3" FeatureTypeID="21">
+          <FeatureVersion ID="9103" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">Sales@Example-Trading.example; info@example.org</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="4" FeatureTypeID="21">
+          <FeatureVersion ID="9104" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">not-an-address</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="5" FeatureTypeID="13">
+          <FeatureVersion ID="9105" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">EXAMPL2AXXX</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="6" FeatureTypeID="345">
+          <FeatureVersion ID="9106" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">0xAbCdEf0123456789aBcDeF0123456789AbCdEf01</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="7" FeatureTypeID="14">
+          <FeatureVersion ID="9107" ReliabilityID="1561">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">false-site.example</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="8" FeatureTypeID="25">
+          <FeatureVersion ID="9001" ReliabilityID="1">
+            <Comment />
+            <VersionLocation LocationID="501" />
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+        <Feature ID="9" FeatureTypeID="25">
+          <FeatureVersion ID="9002" ReliabilityID="1">
+            <Comment />
+            <VersionLocation LocationID="502" />
+          </FeatureVersion>
+          <IdentityReference IdentityID="7001" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+      </Profile>
+    </DistinctParty>
+    <DistinctParty FixedRef="90002">
+      <Comment />
+      <Profile ID="90002" PartySubTypeID="4">
+        <Identity ID="7002" FixedRef="90002" Primary="true" False="false">
+          <Alias FixedRef="90002" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="5" FixedRef="90002" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="90" ScriptID="215" ScriptStatusID="1" Acronym="false">EXAMPLE</NamePartValue>
+              </DocumentedNamePart>
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="91" ScriptID="215" ScriptStatusID="1" Acronym="false">Jane</NamePartValue>
+              </DocumentedNamePart>
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="92" ScriptID="215" ScriptStatusID="1" Acronym="false">Q.</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <NamePartGroups>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="90" NamePartTypeID="1520" />
+            </MasterNamePartGroup>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="91" NamePartTypeID="1521" />
+            </MasterNamePartGroup>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="92" NamePartTypeID="1522" />
+            </MasterNamePartGroup>
+          </NamePartGroups>
+        </Identity>
+        <Identity ID="7012" FixedRef="90002" Primary="false" False="true">
+          <Alias FixedRef="90002" AliasTypeID="1400" Primary="false" LowQuality="false">
+            <DocumentedName ID="6" FixedRef="90002" DocNameStatusID="2">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="93" ScriptID="215" ScriptStatusID="1" Acronym="false">FALSE IDENTITY</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <NamePartGroups>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="93" NamePartTypeID="1520" />
+            </MasterNamePartGroup>
+          </NamePartGroups>
+        </Identity>
+        <Feature ID="10" FeatureTypeID="10">
+          <FeatureVersion ID="9110" ReliabilityID="1">
+            <Comment />
+            <VersionDetail DetailTypeID="1431" DetailReferenceID="1" />
+          </FeatureVersion>
+          <IdentityReference IdentityID="7002" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+      </Profile>
+    </DistinctParty>
+    <DistinctParty FixedRef="90003">
+      <Comment />
+      <Profile ID="90003" PartySubTypeID="1">
+        <Identity ID="7003" FixedRef="90003" Primary="true" False="false">
+          <Alias FixedRef="90003" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="7" FixedRef="90003" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="94" ScriptID="215" ScriptStatusID="1" Acronym="false">EXAMPLE STAR</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <NamePartGroups>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="94" NamePartTypeID="1526" />
+            </MasterNamePartGroup>
+          </NamePartGroups>
+        </Identity>
+      </Profile>
+    </DistinctParty>
+    <DistinctParty FixedRef="90004">
+      <Comment />
+      <Profile ID="90004" PartySubTypeID="3">
+        <Identity ID="7004" FixedRef="90004" Primary="true" False="false">
+          <NamePartGroups />
+        </Identity>
+        <Feature ID="11" FeatureTypeID="21">
+          <FeatureVersion ID="9111" ReliabilityID="1561">
+            <Comment />
+            <VersionDetail DetailTypeID="1432">nobody@example.net</VersionDetail>
+          </FeatureVersion>
+          <IdentityReference IdentityID="7004" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+      </Profile>
+    </DistinctParty>
+    <DistinctParty FixedRef="90005">
+      <Comment />
+      <Profile ID="90005" PartySubTypeID="3">
+        <Identity ID="7005" FixedRef="90005" Primary="true" False="false">
+          <Alias FixedRef="90005" AliasTypeID="1403" Primary="true" LowQuality="false">
+            <DocumentedName ID="8" FixedRef="90005" DocNameStatusID="1">
+              <DocumentedNamePart>
+                <NamePartValue NamePartGroupID="95" ScriptID="215" ScriptStatusID="1" Acronym="false">EXAMPLE NORTHERN WORKS</NamePartValue>
+              </DocumentedNamePart>
+            </DocumentedName>
+          </Alias>
+          <NamePartGroups>
+            <MasterNamePartGroup>
+              <NamePartGroup ID="95" NamePartTypeID="1525" />
+            </MasterNamePartGroup>
+          </NamePartGroups>
+        </Identity>
+        <Feature ID="12" FeatureTypeID="25">
+          <FeatureVersion ID="9003" ReliabilityID="1">
+            <Comment />
+            <VersionLocation LocationID="503" />
+          </FeatureVersion>
+          <IdentityReference IdentityID="7005" IdentityFeatureLinkTypeID="1" />
+        </Feature>
+      </Profile>
+    </DistinctParty>
+  </DistinctParties>
+  <ProfileRelationships />
+  <SanctionsEntries>
+    <SanctionsEntry ID="1" ProfileID="90001" ListID="1550">
+      <EntryEvent ID="1" EntryEventTypeID="1" LegalBasisID="1">
+        <Date CalendarTypeID="1">
+          <Year>2020</Year>
+          <Month>1</Month>
+          <Day>1</Day>
+        </Date>
+        <Comment />
+      </EntryEvent>
+      <SanctionsMeasure ID="1" SanctionsTypeID="1">
+        <Comment>EXAMPLE-PROGRAM</Comment>
+      </SanctionsMeasure>
+    </SanctionsEntry>
+    <SanctionsEntry ID="2" ProfileID="90001" ListID="1551">
+      <EntryEvent ID="2" EntryEventTypeID="1" LegalBasisID="1">
+        <Date CalendarTypeID="1">
+          <Year>2019</Year>
+          <Month>5</Month>
+          <Day>6</Day>
+        </Date>
+        <Comment />
+      </EntryEvent>
+      <SanctionsMeasure ID="2" SanctionsTypeID="1">
+        <DatePeriod CalendarTypeID="1" YearFixed="true" MonthFixed="true" DayFixed="true" />
+      </SanctionsMeasure>
+    </SanctionsEntry>
+    <SanctionsEntry ID="3" ProfileID="90003" ListID="1550">
+      <EntryEvent ID="3" EntryEventTypeID="1" LegalBasisID="1">
+        <Date CalendarTypeID="1">
+          <Year>2024</Year>
+          <Month>12</Month>
+          <Day>31</Day>
+        </Date>
+      </EntryEvent>
+    </SanctionsEntry>
+    <SanctionsEntry ID="4" ProfileID="90005" ListID="1550">
+      <EntryEvent ID="4" EntryEventTypeID="1" LegalBasisID="1">
+        <Date CalendarTypeID="1">
+          <Year>2025</Year>
+          <Month>13</Month>
+          <Day>1</Day>
+        </Date>
+      </EntryEvent>
+    </SanctionsEntry>
+    <SanctionsEntry ID="5" ProfileID="99999" ListID="1550">
+      <EntryEvent ID="5" EntryEventTypeID="1" LegalBasisID="1">
+        <Date CalendarTypeID="1">
+          <Year>2025</Year>
+          <Month>1</Month>
+          <Day>1</Day>
+        </Date>
+      </EntryEvent>
+    </SanctionsEntry>
+  </SanctionsEntries>
+</Sanctions>
